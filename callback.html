@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Techtory Publicador - Connecting</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Techtory Publicador</h1>
+<p id="m">Connecting your TikTok account...</p>
+<script>
+// TikTok redirects here; the code is handed to the Techtory Publicador app running on this computer.
+var q = location.search;
+if (/[?&](code|error)=/.test(q)) location.replace('http://127.0.0.1:53682/cb' + q);
+else document.getElementById('m').textContent = 'Nothing to connect. You can close this page.';
+</script>
+</body></html>
